@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="JS.js" defer></script>
+</head>
+<header>
+    <img src = "">
+    <h1>TESTING WEB</h1>
+</header>
+
+
+<body>
+<div class="row">
+    <section class="card">
+        <h2>Comparador de texto</h2>
+        <input type="text" id="myText" value="First Text">
+        <input type="text" id="myText2" value="Second Text">
+        <button type="button" onclick= "compararTextos()">Compare</button>
+        <h3 id="resultado"></h3>
+    </section>
+
+    <section class = "card">
+        <h3>Contar hasta 30 letras</h3>
+        <input type="text" id="Contar">
+        <button type="button" onclick="contarLetras()">Contar</button>
+        <h3 id="resultado2"></h3>
+    </section>
+</div>
+<div class="row">
+    <section class = "card">
+        <div class="row">
+        <h3>CAMBIO DE COLOR DEL HEADER</h3>
+        <input type="radio" name="color" id="verde" onclick="colorChange('header', 'green')">VERDE
+        <input type="radio" name="color" id="azul" onclick="colorChange('header', 'blue')">AZUL
+        <input type="radio" name="color" id="rojo" onclick="colorChange('header', 'red')">ROJO
+        </div>
+        <div class="row">
+        <h3>CAMBIO DE COLOR DEL FOOTER</h3>
+        <input type="radio" name="color2" id="verde" onclick="colorChange('footer', 'green')">VERDE
+        <input type="radio" name="color2" id="azul" onclick="colorChange('footer', 'blue')">AZUL
+        <input type="radio" name="color2" id="rojo" onclick="colorChange('footer', 'red')">ROJO
+        </div>
+    </section>
+    <section class="card">
+        <h2>RAÍZ CUADRADA</h2>
+        <input type="text" id="RQ">
+        <input type="text" id="raiz">
+        <button type="button" onclick= "raizCuadrada()">Hacer la raíz</button>
+        <h3 id = "resultado3"></h3> 
+    </section>
+</div>
+    <section class="card">
+        <h2>CAMBIAR TAMAÑO</h2>
+        <img src="images/Doot-Doot-Skeleton-meme-5.jpg" id="Skeleton" style="width: 200px">
+        ANCHO<input type="text" id="Ancho">
+        ALTO<input type="text" id="Alto">
+        <button type="button" onclick= "changeSize('Skeleton', 'Ancho', 'Alto')"></button>
+    </section>
+    <section class="card">
+    <div class="row">
+        <h2>GESTION DE UNA CAFETERIA</h2>
+    <div>
+        <h3>Bebida</h3>
+            Te<input type="radio" name="bebida" id="Te" onchange="café()">
+            Cafe<input type="radio" name="bebida" id="Cafe" onchange="café()">
+    </div>
+    <div>
+        <h3>Complemento</h3>
+            Sin leche<input type="radio" name="complemento" id="SinLeche" onchange="café()">
+            Leche<input type="radio" name="complemento" id="Leche" onchange="café()">
+            Leche sin lactosa<input type="radio" name="complemento" id="LecheSin" onchange="café()">
+    </div>
+    <div>
+        <h3>Extras</h3>
+            Sin extras<input type="radio" name="extras" id="Sin" onchange="extra()">
+            Muffin<input type="radio" name="extras" id="Muffin" onchange="extra()">
+            Cookie<input type="radio" name="extras" id="Cookie" onchange="extra()">
+    </div> 
+    <div>
+        <h3>Vaso</h3>
+            Propio - 5% descuento<input type="radio" name="vaso" id="Propio" onchange="café()">
+            Plástico - 5% recargo<input type="radio" name="vaso" id="Plástico" onchange="café()">
+            Sit in<input type="radio" name="vaso" id="Sit in" onchange="café()">
+    </div>     
+        <img src="" alt="" id="bebida">
+        <img src="" alt="" id="extra">
+    </div>
+    </section>
+
+    <section>
+        <footer> DAW - DAM - 2026 </footer>
+    </section>
+</body>
+
+</html>
